@@ -1,0 +1,54 @@
+📝 Manual de Utilização: Chatbot de Portaria e Monitoramento
+Este projeto é um assistente virtual em Python desenvolvido para automatizar o atendimento de empresas de Monitoramento Residencial e Portaria Remota. O sistema utiliza o conceito de controlo de estados, simulando o comportamento real de um bot de WhatsApp.
+
+🚀 Como Executar o Chatbot
+Pré-requisitos
+Antes de começar, certifique-se de que tem o Python 3 instalado no seu computador.
+
+Passo a Passo
+Abra o Terminal ou Prompt de Comando (cmd).
+
+Navegue até à pasta onde o projeto está guardado:
+
+Bash
+cd caminho/para/a/sua/pasta/chatbot-portaria
+Execute o programa com o seguinte comando:
+
+Bash
+python chatbot_whatsapp.py
+🤖 Fluxos de Atendimento (Como Usar)
+O chatbot inicia o atendimento automaticamente assim que recebe uma saudação (como "Olá", "Oi" ou "Bom dia"). A partir daí, o utilizador navega através de menus numéricos.
+
+1. Opção 1: Monitoramento, Suporte e Vendas
+Esta opção é direcionada para clientes que já possuem o sistema de segurança ou desejam contratar.
+
+Ordem de Serviço (Opção 1): O robô solicita o Nome Completo, o Endereço e a Descrição do Defeito. No final, os dados são salvos e uma mensagem de confirmação é exibida.
+
+Financeiro (Opção 2): O robô exibe diretamente o número de WhatsApp do setor financeiro para resolver pendências.
+
+Vendas / Nova Contratação (Opção 3): O robô encaminha o cliente para o contacto dos vendedores via WhatsApp.
+
+2. Opção 2: Portaria Remota (Autorizar Entrada)
+Esta opção é exclusiva para moradores que precisam de registar uma liberação rápida na portaria do condomínio.
+
+Identificação: O bot pede o Nome Completo e o CPF do morador por motivos de segurança.
+
+Tipo de Liberação: O morador escolhe entre:
+
+1 - Visita: O bot solicita o nome completo do visitante.
+
+2 - Entrega: O bot define automaticamente como entregador.
+
+Observação Específica: O morador pode digitar um procedimento especial (Ex: "Deixar a encomenda na casa 14" ou "O visitante vai entrar com o carro azul").
+
+Finalização: O sistema gera um relatório com a hora exata do registo e envia os dados para a portaria.
+
+⚙️ Comandos Úteis do Sistema
+A qualquer momento durante a conversa, o utilizador pode digitar comandos especiais para controlar o fluxo:
+
+Menu ou Reiniciar: Cancela a operação atual e volta imediatamente para o Menu Principal.
+
+Sair: Comando exclusivo do simulador para encerrar a execução do programa no PC.
+
+📊 Estrutura Técnica do Código
+Nota para o Programador: > Os dados preenchidos pelos clientes são guardados temporariamente em memória dentro de dicionários Python (estados_clientes, registos_os e registos_portaria). Caso o programa seja fechado, os dados de simulação serão limpos. Para produção, recomenda-se a ligação a um banco de dados (como SQLite ou MySQL).
